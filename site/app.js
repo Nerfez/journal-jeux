@@ -22,7 +22,20 @@ function fiche(g) {
     ['Périodes', g.periodes.map(p => date(p.debut) + ' au ' + date(p.fin)).join(', ')]];
   app.innerHTML = `<div class="boite fiche"><div>${img(g)}<div class="note">${g.note}/10</div></div><div><h2>${esc(g.titre)}</h2>` +
     infos.filter(i => i[1] && i[1].length !== 0).map(([k, v]) => `<b>${k} :</b> ${esc(v)}<br>`).join('') +
-    `${marked.parse(g.review)}</div></div>`;
+    `${marked.parse(g.review)}</div></div>` + carrousel(g);
+  const piste = document.getElementById('piste');
+  if (!piste) return;
+  app.querySelectorAll('[data-sens]').forEach(b =>
+    b.onclick = () => piste.scrollBy({ left: b.dataset.sens * piste.clientWidth, behavior: 'smooth' }));
+}
+function carrousel(g) {
+  if (!g.screens.length) return '';
+  const images = g.screens.map((nom, i) => {
+    const url = `jeux/${encodeURIComponent(g.slug)}/screens/${encodeURIComponent(nom)}`;
+    return `<a href="${url}" target="_blank"><img src="${url}" loading="lazy" alt="Capture ${i + 1} de ${esc(g.titre)}"></a>`;
+  }).join('');
+  const boutons = g.screens.length > 1 ? '<button data-sens="-1">Précédente</button> <button data-sens="1">Suivante</button>' : '';
+  return `<div class="boite"><h3>Captures de l’aventure</h3><div class="piste" id="piste">${images}</div>${boutons}</div>`;
 }
 function compter(valeurs) {
   const c = {};
