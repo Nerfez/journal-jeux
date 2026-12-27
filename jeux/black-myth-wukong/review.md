@@ -10,7 +10,7 @@ sortie: 2024
 developpeur: Game Science
 coup_de_coeur: oui
 a_refaire: oui
-tags: top-2024, mes-jeux-pref, goty
+tags: top-2024, mes-jeux-pref
 periodes:
   - 2024-08-20 > 2024-12-31
 ---

@@ -10,7 +10,7 @@ sortie: 2026
 developpeur: Pearl Abyss
 coup_de_coeur: oui
 a_refaire: oui
-tags: top-2026, mes-jeux-pref, goty
+tags: top-2026, mes-jeux-pref
 periodes:
   - 2026-03-19 > 2026-12-31
 ---

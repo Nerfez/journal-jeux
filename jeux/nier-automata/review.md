@@ -10,7 +10,7 @@ sortie: 2017
 developpeur: Square Enix
 coup_de_coeur: oui
 a_refaire: non
-tags: mes-jeux-pref, goty
+tags: mes-jeux-pref
 periodes:
   - 2024-08-01 > 2024-10-31
 ---

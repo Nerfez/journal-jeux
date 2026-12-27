@@ -10,7 +10,7 @@ sortie: 2025
 developpeur: Deep Silver
 coup_de_coeur: oui
 a_refaire: oui
-tags: top-2025, mes-jeux-pref, goty
+tags: top-2025, mes-jeux-pref
 periodes:
   - 2025-02-04 > 2025-05-31
 ---

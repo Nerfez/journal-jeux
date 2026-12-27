@@ -15,5 +15,4 @@ periodes:
 ---
 C'est le Persona que j'aime clairement le moins. Pourtant les musiques sont toujours superbes, la version remake permet d'avoir des graphismes et un gameplay au gout du jour semblable à Persona 5 mais le tartare est malheureusement beaucoup trop chiant. Ca me donne pas du tout envie de combattre et les relations ne m'intéressent pas tant que ça, c'est le protagoniste le plus vide qu'il m'a été donné de jouer dans un Persona et ça me donne pas forcément envie de poursuivre, c'est vite ennuyant.
 
-**Points forts :** .
 **Points faibles :** tartare.
