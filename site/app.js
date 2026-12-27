@@ -22,13 +22,17 @@ const filtres = {
 const note = (g) => (g.note === null ? "pas encore noté" : g.note + "/10");
 const coeur = (g) =>
   g.coup_de_coeur === "oui" ? '<span class="tampon">Coup de cœur</span>' : "";
+const platine = (g) =>
+  norm(g.statut || "") === "platine"
+    ? '<svg class="platine" viewBox="0 0 40 40" role="img" aria-label="Platiné"><title>Platiné</title><path d="M20 1l17 9v20l-17 9-17-9V10z" fill="#dce8f5" stroke="#2b4a70" stroke-width="3"/><path d="M20 9l3 8h8l-6.5 5 2.5 8-7-5-7 5 2.5-8L9 17h8z" fill="#2b4a70"/></svg>'
+    : "";
 const uniques = (l) => [...new Set(l.filter(Boolean))].sort();
 const jouesEn = (g) =>
   uniques(
     g.periodes.flatMap((p) => [p.debut.slice(0, 4), (p.fin || "").slice(0, 4)]),
   );
 const carte = (g) =>
-  `<a class="carte" href="#jeu/${encodeURIComponent(g.slug)}"><span class="visuel">${img(g)}${coeur(g)}</span><b>${esc(g.titre)}</b><br>${note(g)}, ${esc(g.plateforme)}</a>`;
+  `<a class="carte" href="#jeu/${encodeURIComponent(g.slug)}"><span class="visuel">${img(g)}${coeur(g)}${platine(g)}</span><b>${esc(g.titre)}</b><br>${note(g)}, ${esc(g.plateforme)}</a>`;
 
 function collection() {
   const enCours = games.filter((g) => g.periodes.some((p) => !p.fin));
@@ -114,7 +118,7 @@ function fiche(g) {
     ],
   ];
   app.innerHTML =
-    `<div class="boite fiche"><div><span class="visuel">${img(g)}${coeur(g)}</span><div class="note">${note(g)}</div></div><div><h2>${esc(g.titre)}</h2>` +
+    `<div class="boite fiche"><div><span class="visuel">${img(g)}${coeur(g)}${platine(g)}</span><div class="note">${note(g)}</div></div><div><h2>${esc(g.titre)}</h2>` +
     infos
       .filter((i) => i[1] && i[1].length !== 0)
       .map(([k, v]) => `<b>${k} :</b> ${esc(v)}<br>`)
@@ -277,6 +281,19 @@ function bilan() {
       : "") +
     (genre ? bloc("Genre dominant", genre[0]) : "") +
     bloc("Console favorite", console_[0]) +
+    bloc(
+      `Platines en ${an}`,
+      l.filter(
+        (g) =>
+          platine(g) &&
+          g.periodes
+            .map((p) => p.fin || "")
+            .sort()
+            .at(-1)
+            .startsWith(an),
+      ).length,
+    ) +
+    bloc("Platines au total", games.filter(platine).length) +
     "</div>";
   document.getElementById("an").onchange = (e) => {
     anneeBilan = e.target.value;
