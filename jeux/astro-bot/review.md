@@ -2,10 +2,9 @@
 titre: Astro bot
 jaquette: cover.jpg
 plateforme: PS5
-genres: Plateform 3D, Solo
+genres: Plateform 3D
 note: 6.5
 statut: en cours
-progress: 67%
 heures: 11
 sortie: 2024
 developpeur: Sony Interactive Entertainment
