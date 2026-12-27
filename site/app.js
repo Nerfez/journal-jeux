@@ -123,16 +123,14 @@ function fiche(g) {
     carrousel(g);
   const piste = document.getElementById("piste");
   if (!piste) return;
-  app
-    .querySelectorAll("[data-sens]")
-    .forEach(
-      (b) =>
-        (b.onclick = () =>
-          piste.scrollBy({
-            left: b.dataset.sens * piste.clientWidth,
-            behavior: "smooth",
-          })),
-    );
+  app.querySelectorAll("[data-sens]").forEach(
+    (b) =>
+      (b.onclick = () =>
+        piste.scrollBy({
+          left: b.dataset.sens * piste.clientWidth,
+          behavior: "smooth",
+        })),
+  );
 }
 function carrousel(g) {
   if (!g.screens.length) return "";
