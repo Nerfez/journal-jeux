@@ -1,2 +1,4 @@
 # Titre | console | remarque
-- Jeu fictif en attente | PS2 | Recommandé par un ami
+- Persona 2 | PS1 | Quand j'aurais reçu ma odin portal 3
+- Xanadu Next | PC | Quand j'aurais reçu ma odin portal 3
+- Flower, Sun, and Rain | PS2 | Quand j'aurais reçu ma odin portal 3
