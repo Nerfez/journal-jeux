@@ -10,7 +10,7 @@ sortie: 2020
 developpeur: CD Projekt
 coup_de_coeur: oui
 a_refaire: non
-tags: mes-jeux-pref
+tags: mes-jeux-pref, goty
 periodes:
   - 2025-04-01 > 2025-06-15
 ---
