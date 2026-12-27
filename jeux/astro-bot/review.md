@@ -2,7 +2,7 @@
 titre: Astro bot
 jaquette: cover.jpg
 plateforme: PS5
-genres: Plateform 3D
+genres: Plateforme
 note: 6.5
 statut: terminé
 heures: 13

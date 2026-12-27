@@ -1,7 +1,7 @@
 ---
 titre: Persona 4 The Golden
 jaquette: cover.webp
-plateforme: PS5
+plateforme: PS4
 genres: RPG, Aventure
 note: 10
 statut: en cours
