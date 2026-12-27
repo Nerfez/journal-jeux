@@ -33,6 +33,8 @@ for f in sorted(root.glob("jeux/*/review.md")):
             periods.append({"debut": d[1], "fin": None if d[2] == "en cours" else d[2]})
         g["periodes"] = periods
         assert (f.parent / g["jaquette"]).is_file(), "jaquette introuvable"
+        g["screens"] = sorted(s.name for s in (f.parent / "screens").glob("*")
+                              if s.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp", ".gif"))
         games.append(g)
     except (AssertionError, ValueError) as e:
         errors.append(f"{f}: {e}")
