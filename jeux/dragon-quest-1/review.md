@@ -8,7 +8,7 @@ statut: terminé
 heures: 20
 sortie: 2025
 developpeur: Square Enix
-coup_de_coeur: oui
+coup_de_coeur: non
 a_refaire: non
 periodes:
   - 2026-09-01 > 2026-11-15
