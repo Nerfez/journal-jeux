@@ -21,9 +21,9 @@ for f in sorted(root.glob("jeux/*/review.md")):
             key, val = (x.strip() for x in line.split(":", 1))
             g[key] = val.strip('"') if val else []
     try:
-        for k in ("titre", "jaquette", "note", "plateforme", "statut"):
+        for k in ("titre", "jaquette", "plateforme", "statut"):
             assert g.get(k), f"champ '{k}' manquant"
-        g["note"] = float(g["note"].replace(",", "."))
+        g["note"] = float(g["note"].replace(",", ".")) if g.get("note") else None
         g["heures"] = float(g.get("heures") or 0)
         g["genres"] = [x.strip() for x in g.get("genres", "").split(",") if x.strip()]
         periods = []
@@ -42,4 +42,8 @@ for f in sorted(root.glob("jeux/*/review.md")):
 if errors:
     raise SystemExit("\n".join(errors))
 (out / "games.json").write_text(json.dumps(games, ensure_ascii=False), encoding="utf-8")
+todo = root / "a-faire.md"
+lines = todo.read_text(encoding="utf-8-sig").splitlines() if todo.exists() else []
+backlog = [[x.strip() for x in l[2:].split("|")] for l in lines if l.startswith("- ")]
+(out / "backlog.json").write_text(json.dumps(backlog, ensure_ascii=False), encoding="utf-8")
 print(len(games), "jeux générés")
