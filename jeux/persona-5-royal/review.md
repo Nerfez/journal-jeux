@@ -10,6 +10,7 @@ sortie: 2019
 developpeur: Atlus
 coup_de_coeur: non
 a_refaire: non
+tags: mes-jeux-pref
 periodes:
   - 2026-04-01 > 2026-05-31
 ---

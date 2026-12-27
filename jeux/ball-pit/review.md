@@ -10,6 +10,7 @@ sortie: 2025
 developpeur: Devolver
 coup_de_coeur: oui
 a_refaire: non
+tags: top-2025
 periodes:
   - 2025-11-01 > 2025-11-15
 ---

@@ -10,6 +10,7 @@ sortie: 2026
 developpeur: Rockstar
 coup_de_coeur: non
 a_refaire: non
+tags: top-2026
 periodes:
   - 2026-11-19 > 2026-12-15
 ---

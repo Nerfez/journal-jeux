@@ -10,6 +10,7 @@ sortie: 2025
 developpeur: Game Freak
 coup_de_coeur: non
 a_refaire: non
+tags: mes-jeux-flop
 periodes:
   - 2026-08-10 > 2026-08-31
 ---

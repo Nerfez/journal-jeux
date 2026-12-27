@@ -10,6 +10,7 @@ sortie: 2026
 developpeur: Square Enix
 coup_de_coeur: non
 a_refaire: non
+tags: top-2026
 periodes:
   - 2026-12-03 > 2026-12-15
 ---

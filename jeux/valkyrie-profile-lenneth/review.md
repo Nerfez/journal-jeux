@@ -10,6 +10,7 @@ sortie: 1999
 developpeur: Square Enix
 coup_de_coeur: oui
 a_refaire: oui
+tags: mes-jeux-pref
 periodes:
   - 2026-11-01 > 2026-12-31
 ---

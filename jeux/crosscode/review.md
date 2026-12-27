@@ -10,6 +10,7 @@ sortie: 2018
 developpeur: Deck13 Interactive
 coup_de_coeur: oui
 a_refaire: non
+tags: mes-jeux-pref
 periodes:
   - 2026-05-01 > 2026-05-31
 ---

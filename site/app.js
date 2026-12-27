@@ -302,18 +302,62 @@ function bilan() {
     bilan();
   };
 }
+const tags = (g) =>
+  [g.tags || []]
+    .flat()
+    .join(",")
+    .split(",")
+    .map((t) => t.trim())
+    .filter(Boolean)
+    .map((t) => {
+      const [nom, rang] = t.split(":");
+      return { nom: nom.trim(), rang: +rang || Infinity };
+    });
+const titre = (nom) => (nom[0].toUpperCase() + nom.slice(1)).replace(/-/g, " ");
+const rangDe = (g, nom) => tags(g).find((t) => t.nom === nom).rang;
+const contenu = (nom) =>
+  games
+    .filter((g) => tags(g).some((t) => t.nom === nom))
+    .sort(
+      (a, b) =>
+        rangDe(a, nom) - rangDe(b, nom) || 0 || (b.note ?? -1) - (a.note ?? -1),
+    );
+const nomsListes = () =>
+  uniques(games.flatMap((g) => tags(g).map((t) => t.nom)));
+function listes() {
+  app.innerHTML =
+    nomsListes()
+      .map(
+        (n) =>
+          `<div class="boite"><h2><a href="#liste/${encodeURIComponent(n)}">${esc(titre(n))}</a></h2><small>${contenu(n).length} jeu(x)</small></div>`,
+      )
+      .join("") || '<div class="boite">Aucune playlist pour le moment.</div>';
+}
+function liste(nom) {
+  app.innerHTML =
+    `<div class="boite"><h2>${esc(titre(nom))}</h2></div><div class="grille">` +
+    contenu(nom)
+      .map((g, i) => `<div><div class="rang">#${i + 1}</div>${carte(g)}</div>`)
+      .join("") +
+    "</div>";
+}
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   const g = games.find((x) => h === "jeu/" + x.slug);
+  const p = nomsListes().find((n) => h === "liste/" + n);
   g
     ? fiche(g)
-    : h === "stats"
-      ? stats()
-      : h === "afaire"
-        ? aFaire()
-        : h === "bilan"
-          ? bilan()
-          : collection();
+    : p
+      ? liste(p)
+      : h === "playlists"
+        ? listes()
+        : h === "stats"
+          ? stats()
+          : h === "afaire"
+            ? aFaire()
+            : h === "bilan"
+              ? bilan()
+              : collection();
   app.classList.remove("entree");
   void app.offsetWidth;
   app.classList.add("entree");

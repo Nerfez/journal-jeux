@@ -10,6 +10,7 @@ sortie: 2025
 developpeur: Electronic Arts
 coup_de_coeur: non
 a_refaire: non
+tags: mes-jeux-flop
 periodes:
   - 2025-10-10 > 2025-11-31
 ---

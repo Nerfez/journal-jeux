@@ -10,6 +10,7 @@ sortie: 2020
 developpeur: Square Enix
 coup_de_coeur: non
 a_refaire: non
+tags: mes-jeux-flop
 periodes:
   - 2026-02-10 > 2026-02-31
 ---

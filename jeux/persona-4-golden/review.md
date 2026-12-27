@@ -10,6 +10,7 @@ sortie: 2012
 developpeur: Atlus
 coup_de_coeur: oui
 a_refaire: oui
+tags: mes-jeux-pref
 periodes:
   - 2026-06-01 > 2026-12-01
 ---

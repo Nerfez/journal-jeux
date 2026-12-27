@@ -10,6 +10,7 @@ sortie: 2024
 developpeur: Polychroma
 coup_de_coeur: non
 a_refaire: oui
+tags: mes-jeux-pref
 periodes:
   - 2026-08-01 > 2026-08-31
 ---
