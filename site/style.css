@@ -21,3 +21,7 @@ img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
 .boite{margin-bottom:16px;padding:16px}
 .barre{display:grid;grid-template-columns:8em 1fr 2em;gap:8px;align-items:center}
 .barre i{height:12px;background:var(--accent)}
+.piste{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-bottom:10px}
+.piste a{flex:0 0 100%;scroll-snap-align:start}
+.piste img{aspect-ratio:16/9;object-fit:contain;background:#000}
+.boite button{font:inherit;padding:4px 14px;border:2px solid var(--barre);background:var(--panneau);color:var(--texte);border-radius:16px 2px;cursor:pointer}
