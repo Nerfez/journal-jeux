@@ -31,8 +31,10 @@ const jouesEn = (g) =>
   uniques(
     g.periodes.flatMap((p) => [p.debut.slice(0, 4), (p.fin || "").slice(0, 4)]),
   );
+const delaisse = (g) =>
+  ["delaisse", "abandonne"].includes(norm(g.statut || ""));
 const carte = (g) =>
-  `<a class="carte" href="#jeu/${encodeURIComponent(g.slug)}"><span class="visuel">${img(g)}${coeur(g)}${platine(g)}</span><b>${esc(g.titre)}</b><br>${note(g)}, ${esc(g.plateforme)}</a>`;
+  `<a class="carte${delaisse(g) ? " delaisse" : ""}" href="#jeu/${encodeURIComponent(g.slug)}"><span class="visuel">${img(g)}${coeur(g)}${platine(g)}</span><b>${esc(g.titre)}</b><br>${note(g)}, ${esc(g.plateforme)}</a>`;
 
 function collection() {
   const enCours = games.filter((g) => g.periodes.some((p) => !p.fin));

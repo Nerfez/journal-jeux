@@ -315,3 +315,22 @@ img {
   height: 40px;
   filter: drop-shadow(2px 2px 0 #000a);
 }
+.boite h2 a {
+  color: inherit;
+}
+.rang {
+  font:
+    2rem/1.2 Anton,
+    sans-serif;
+  color: var(--accent);
+}
+.grille .carte {
+  display: block;
+}
+.delaisse img {
+  filter: grayscale(1) brightness(0.75);
+}
+.delaisse:hover img,
+.delaisse:focus-visible img {
+  filter: none;
+}
