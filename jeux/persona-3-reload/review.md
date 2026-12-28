@@ -3,7 +3,7 @@ titre: Persona 3 Reload
 jaquette: cover.jpg
 plateforme: PS5
 genres: RPG, Aventure
-note: 6
+note: 4
 statut: délaissé
 heures: 30
 sortie: 2024
