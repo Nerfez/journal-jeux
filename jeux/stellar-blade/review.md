@@ -1,6 +1,6 @@
 ---
 titre: Stellar Blade
-jaquette:
+jaquette: cover.jpeg
 plateforme: PS5
 genres: RPG, Aventure
 note: 7
