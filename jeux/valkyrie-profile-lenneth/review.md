@@ -4,7 +4,7 @@ jaquette: cover.jpg
 plateforme: PS1
 genres: Plateforme, RPG, Aventure
 note: 8
-statut: délaissé
+statut: en cours
 heures: 2
 sortie: 1999
 developpeur: Square Enix

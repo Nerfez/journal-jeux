@@ -4,7 +4,7 @@ jaquette: cover.webp
 plateforme: PS4
 genres: RPG, Aventure
 note: 10
-statut: en cours
+statut: terminé
 heures: 52
 sortie: 2012
 developpeur: Atlus
