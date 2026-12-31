@@ -8,7 +8,7 @@ statut: terminé
 heures: 74
 sortie: 2025
 developpeur: Deep Silver
-coup_de_coeur: oui
+coup_de_coeur: non
 a_refaire: oui
 tags: top-2025, mes-jeux-pref
 periodes:

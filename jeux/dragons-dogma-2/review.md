@@ -8,7 +8,7 @@ statut: platiné
 heures: 103
 sortie: 2024
 developpeur: Capcom
-coup_de_coeur: oui
+coup_de_coeur: non
 a_refaire: oui
 tags: top-2024, mes-jeux-pref
 periodes:

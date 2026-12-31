@@ -4,11 +4,11 @@ jaquette: cover.jpg
 plateforme: PS5
 genres: RPG, Aventure
 note: 9
-statut: en cours
+statut: terminé
 heures: 186
 sortie: 2026
 developpeur: Pearl Abyss
-coup_de_coeur: oui
+coup_de_coeur: non
 a_refaire: oui
 tags: top-2026, mes-jeux-pref
 periodes:

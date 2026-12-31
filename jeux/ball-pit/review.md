@@ -8,7 +8,7 @@ statut: platiné
 heures: 44
 sortie: 2025
 developpeur: Devolver
-coup_de_coeur: oui
+coup_de_coeur: non
 a_refaire: non
 tags: top-2025
 periodes:

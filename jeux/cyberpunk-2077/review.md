@@ -8,7 +8,7 @@ statut: platiné
 heures: 122
 sortie: 2020
 developpeur: CD Projekt
-coup_de_coeur: oui
+coup_de_coeur: non
 a_refaire: non
 tags: mes-jeux-pref
 periodes:
